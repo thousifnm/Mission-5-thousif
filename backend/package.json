@@ -1,0 +1,17 @@
+{
+  "name": "turners-auctions",
+  "private": true,
+  "workspaces": [
+    "packages/cli",
+    "packages/api"
+  ],
+  "scripts": {
+    "postinstall": "echo \"Workspaces installed\"",
+    "seed:dry": "node packages/cli/bin/turners.js seed -f ../../seeds/auctions.json --dry-run",
+    "seed": "node packages/cli/bin/turners.js seed -f ../../seeds/auctions.json",
+    "delete": "node packages/cli/bin/turners.js delete",
+    "reset": "node packages/cli/bin/turners.js reset -f ../../seeds/auctions.json",
+    "api": "node packages/api/src/server.js",
+    "dev": "npm run api"
+  }
+}

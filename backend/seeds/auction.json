@@ -1,0 +1,20 @@
+[
+  {
+    "title": "2016 Toyota Corolla GX",
+    "description": "Reliable hatchback, 120k km, NZ new, full service history.",
+    "start_price": 4500,
+    "reserve_price": 7200
+  },
+  {
+    "title": "2012 Ford Ranger XLT",
+    "description": "Double cab 4x4, tow bar, service records included.",
+    "start_price": 9000,
+    "reserve_price": 15000
+  },
+  {
+    "title": "2019 Mazda CX-5 GSX",
+    "description": "One owner, low km, advanced safety features.",
+    "start_price": 15000,
+    "reserve_price": 23000
+  }
+]
